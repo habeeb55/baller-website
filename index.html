@@ -1,0 +1,109 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>BALLER</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<header>
+    <h1>BALLER ⚽</h1>
+    <p>Football Intelligence. Beyond Predictions.</p>
+</header>
+
+<main id="home-screen">
+
+    <section class="welcome">
+        <h2>Welcome, Manager.</h2>
+        <p>Your football intelligence assistant is ready.</p>
+    </section>
+
+    <section class="dashboard">
+        <h2>What would you like to do?</h2>
+
+        <div class="feature-grid">
+
+            <button class="feature" onclick="showChat()">
+                💬
+                <span>Chat with BALLER</span>
+            </button>
+
+            <button class="feature" onclick="openFeature('Match Analysis')">
+                📊
+                <span>Match Analysis</span>
+            </button>
+
+            <button class="feature" onclick="openFeature('Live Scores')">
+                ⚽
+                <span>Live Scores</span>
+            </button>
+
+            <button class="feature" onclick="openFeature('Predictions')">
+                🎯
+                <span>Prediction Lab</span>
+            </button>
+
+            <button class="feature" onclick="openFeature('Team Statistics')">
+                📈
+                <span>Team Statistics</span>
+            </button>
+
+            <button class="feature" onclick="openFeature('History')">
+                📋
+                <span>Prediction History</span>
+            </button>
+
+        </div>
+    </section>
+
+    <section class="status">
+        <h3>BALLER STATUS</h3>
+        <p>🟢 Your assistant is online-ready.</p>
+        <small>Live football data requires internet.</small>
+    </section>
+
+</main>
+
+<!-- CHAT SCREEN -->
+
+<main id="chat-screen" style="display:none;">
+
+    <button onclick="goHome()">← Back to Home</button>
+
+    <section class="chat-header">
+        <h2>💬 BALLER CHAT</h2>
+        <p>Your football discussion starts here.</p>
+    </section>
+
+    <div id="chat-messages">
+        <div class="bot-message">
+            Welcome back, Manager! ⚽
+            <br><br>
+            What are we discussing today?
+        </div>
+    </div>
+
+    <div class="chat-input">
+        <input
+            type="text"
+            id="user-input"
+            placeholder="Ask BALLER about football..."
+        >
+
+        <button onclick="sendMessage()">Send</button>
+    </div>
+
+</main>
+
+<footer>
+    <p>Powered by Fezian Innovative Dynamics</p>
+    <p>© 2026 BALLER</p>
+</footer>
+
+<script src="script.js"></script>
+
+</body>
+</html>  
